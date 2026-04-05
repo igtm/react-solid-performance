@@ -1,0 +1,44 @@
+:root {
+  color: #e9f1f7;
+  background:
+    radial-gradient(circle at top, rgba(57, 122, 214, 0.32), transparent 34%),
+    linear-gradient(180deg, #071018 0%, #08131e 44%, #03070c 100%);
+  font-family: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --border: rgba(163, 196, 219, 0.16);
+  --muted: #88a4be;
+  --muted-strong: #b5c6d6;
+  --accent: #66d9ff;
+  --mono: 'IBM Plex Mono', 'SFMono-Regular', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}

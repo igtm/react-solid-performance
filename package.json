@@ -1,0 +1,13 @@
+{
+  "name": "compare-react-solid-benchmark",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:all": "pnpm --dir react build && pnpm --dir react-compiler build && pnpm --dir solid build",
+    "benchmark": "node ./benchmarks/run-benchmarks.mjs",
+    "benchmark:install-browser": "playwright install chromium"
+  },
+  "devDependencies": {
+    "playwright": "^1.55.1"
+  }
+}

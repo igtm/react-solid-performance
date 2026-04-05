@@ -1,0 +1,678 @@
+{
+  "measuredAt": "2026-04-05T12:44:01.038Z",
+  "cpuThrottleRate": 4,
+  "runsPerApp": 5,
+  "apps": {
+    "react": [
+      {
+        "round": 1,
+        "result": {
+          "framework": "react",
+          "totalDurationMs": 3256.5,
+          "measuredTicks": 120,
+          "tickLatencyMs": {
+            "min": 21,
+            "max": 43.5,
+            "mean": 26.987,
+            "p50": 25.9,
+            "p95": 35.6,
+            "count": 120
+          },
+          "droppedFrames": 121,
+          "sparseComputeCalls": 57600,
+          "denseComputeCalls": 11520,
+          "longTaskCount": 0,
+          "longTaskDurationMs": 0,
+          "checksum": "1e2e1f58",
+          "completedAt": "2026-04-05T12:43:03.467Z"
+        },
+        "browserMetrics": {
+          "LayoutDuration": 0.976196,
+          "RecalcStyleDuration": 0.151725,
+          "ScriptDuration": 1.419634,
+          "TaskDuration": 4.323523,
+          "JSHeapUsedSize": 9294216
+        }
+      },
+      {
+        "round": 2,
+        "result": {
+          "framework": "react",
+          "totalDurationMs": 3168.2,
+          "measuredTicks": 120,
+          "tickLatencyMs": {
+            "min": 22.1,
+            "max": 40.8,
+            "mean": 26.26,
+            "p50": 26,
+            "p95": 30.3,
+            "count": 120
+          },
+          "droppedFrames": 120,
+          "sparseComputeCalls": 57600,
+          "denseComputeCalls": 11520,
+          "longTaskCount": 0,
+          "longTaskDurationMs": 0,
+          "checksum": "1e2e1f58",
+          "completedAt": "2026-04-05T12:43:17.268Z"
+        },
+        "browserMetrics": {
+          "LayoutDuration": 0.931941,
+          "RecalcStyleDuration": 0.153992,
+          "ScriptDuration": 1.456223,
+          "TaskDuration": 4.322293,
+          "JSHeapUsedSize": 6139208
+        }
+      },
+      {
+        "round": 3,
+        "result": {
+          "framework": "react",
+          "totalDurationMs": 3299.8,
+          "measuredTicks": 120,
+          "tickLatencyMs": {
+            "min": 22,
+            "max": 45.7,
+            "mean": 27.343,
+            "p50": 25.9,
+            "p95": 37.5,
+            "count": 120
+          },
+          "droppedFrames": 121,
+          "sparseComputeCalls": 57600,
+          "denseComputeCalls": 11520,
+          "longTaskCount": 0,
+          "longTaskDurationMs": 0,
+          "checksum": "1e2e1f58",
+          "completedAt": "2026-04-05T12:43:28.436Z"
+        },
+        "browserMetrics": {
+          "LayoutDuration": 1.024008,
+          "RecalcStyleDuration": 0.147731,
+          "ScriptDuration": 1.522543,
+          "TaskDuration": 4.525024,
+          "JSHeapUsedSize": 9295160
+        }
+      },
+      {
+        "round": 4,
+        "result": {
+          "framework": "react",
+          "totalDurationMs": 3053.1,
+          "measuredTicks": 120,
+          "tickLatencyMs": {
+            "min": 21.1,
+            "max": 41.8,
+            "mean": 25.294,
+            "p50": 24.9,
+            "p95": 28.8,
+            "count": 120
+          },
+          "droppedFrames": 121,
+          "sparseComputeCalls": 57600,
+          "denseComputeCalls": 11520,
+          "longTaskCount": 0,
+          "longTaskDurationMs": 0,
+          "checksum": "1e2e1f58",
+          "completedAt": "2026-04-05T12:43:40.144Z"
+        },
+        "browserMetrics": {
+          "LayoutDuration": 0.905569,
+          "RecalcStyleDuration": 0.135583,
+          "ScriptDuration": 1.357365,
+          "TaskDuration": 4.096751,
+          "JSHeapUsedSize": 5784584
+        }
+      },
+      {
+        "round": 5,
+        "result": {
+          "framework": "react",
+          "totalDurationMs": 3158.1,
+          "measuredTicks": 120,
+          "tickLatencyMs": {
+            "min": 22.8,
+            "max": 42.1,
+            "mean": 26.193,
+            "p50": 25.3,
+            "p95": 32.8,
+            "count": 120
+          },
+          "droppedFrames": 121,
+          "sparseComputeCalls": 57600,
+          "denseComputeCalls": 11520,
+          "longTaskCount": 0,
+          "longTaskDurationMs": 0,
+          "checksum": "1e2e1f58",
+          "completedAt": "2026-04-05T12:43:53.808Z"
+        },
+        "browserMetrics": {
+          "LayoutDuration": 0.923269,
+          "RecalcStyleDuration": 0.134544,
+          "ScriptDuration": 1.43761,
+          "TaskDuration": 4.225075,
+          "JSHeapUsedSize": 11005664
+        }
+      }
+    ],
+    "react-compiler": [
+      {
+        "round": 1,
+        "result": {
+          "framework": "react-compiler",
+          "totalDurationMs": 2831.6,
+          "measuredTicks": 120,
+          "tickLatencyMs": {
+            "min": 19.2,
+            "max": 34.4,
+            "mean": 23.444,
+            "p50": 22.5,
+            "p95": 28.4,
+            "count": 120
+          },
+          "droppedFrames": 120,
+          "sparseComputeCalls": 760,
+          "denseComputeCalls": 11520,
+          "longTaskCount": 0,
+          "longTaskDurationMs": 0,
+          "checksum": "1e2e1f58",
+          "completedAt": "2026-04-05T12:43:09.606Z"
+        },
+        "browserMetrics": {
+          "LayoutDuration": 1.052341,
+          "RecalcStyleDuration": 0.155951,
+          "ScriptDuration": 0.750456,
+          "TaskDuration": 3.866437,
+          "JSHeapUsedSize": 7520088
+        }
+      },
+      {
+        "round": 2,
+        "result": {
+          "framework": "react-compiler",
+          "totalDurationMs": 2515.5,
+          "measuredTicks": 120,
+          "tickLatencyMs": {
+            "min": 17.5,
+            "max": 33.6,
+            "mean": 20.827,
+            "p50": 20.5,
+            "p95": 24.9,
+            "count": 120
+          },
+          "droppedFrames": 120,
+          "sparseComputeCalls": 760,
+          "denseComputeCalls": 11520,
+          "longTaskCount": 0,
+          "longTaskDurationMs": 0,
+          "checksum": "1e2e1f58",
+          "completedAt": "2026-04-05T12:43:20.736Z"
+        },
+        "browserMetrics": {
+          "LayoutDuration": 0.925338,
+          "RecalcStyleDuration": 0.138096,
+          "ScriptDuration": 0.661998,
+          "TaskDuration": 3.412673,
+          "JSHeapUsedSize": 7500384
+        }
+      },
+      {
+        "round": 3,
+        "result": {
+          "framework": "react-compiler",
+          "totalDurationMs": 2890.8,
+          "measuredTicks": 120,
+          "tickLatencyMs": {
+            "min": 17,
+            "max": 37.5,
+            "mean": 23.966,
+            "p50": 24,
+            "p95": 29.8,
+            "count": 120
+          },
+          "droppedFrames": 120,
+          "sparseComputeCalls": 760,
+          "denseComputeCalls": 11520,
+          "longTaskCount": 0,
+          "longTaskDurationMs": 0,
+          "checksum": "1e2e1f58",
+          "completedAt": "2026-04-05T12:43:32.464Z"
+        },
+        "browserMetrics": {
+          "LayoutDuration": 1.093891,
+          "RecalcStyleDuration": 0.152208,
+          "ScriptDuration": 0.77263,
+          "TaskDuration": 3.956889,
+          "JSHeapUsedSize": 7532992
+        }
+      },
+      {
+        "round": 4,
+        "result": {
+          "framework": "react-compiler",
+          "totalDurationMs": 2902.8,
+          "measuredTicks": 120,
+          "tickLatencyMs": {
+            "min": 18.2,
+            "max": 35.4,
+            "mean": 24.029,
+            "p50": 23.8,
+            "p95": 29.8,
+            "count": 120
+          },
+          "droppedFrames": 120,
+          "sparseComputeCalls": 760,
+          "denseComputeCalls": 11520,
+          "longTaskCount": 0,
+          "longTaskDurationMs": 0,
+          "checksum": "1e2e1f58",
+          "completedAt": "2026-04-05T12:43:46.238Z"
+        },
+        "browserMetrics": {
+          "LayoutDuration": 1.04125,
+          "RecalcStyleDuration": 0.150176,
+          "ScriptDuration": 0.719491,
+          "TaskDuration": 3.823323,
+          "JSHeapUsedSize": 7980808
+        }
+      },
+      {
+        "round": 5,
+        "result": {
+          "framework": "react-compiler",
+          "totalDurationMs": 2615.5,
+          "measuredTicks": 120,
+          "tickLatencyMs": {
+            "min": 18,
+            "max": 37.9,
+            "mean": 21.646,
+            "p50": 21.6,
+            "p95": 25.1,
+            "count": 120
+          },
+          "droppedFrames": 120,
+          "sparseComputeCalls": 760,
+          "denseComputeCalls": 11520,
+          "longTaskCount": 0,
+          "longTaskDurationMs": 0,
+          "checksum": "1e2e1f58",
+          "completedAt": "2026-04-05T12:43:57.405Z"
+        },
+        "browserMetrics": {
+          "LayoutDuration": 0.954455,
+          "RecalcStyleDuration": 0.138411,
+          "ScriptDuration": 0.680855,
+          "TaskDuration": 3.548439,
+          "JSHeapUsedSize": 7534448
+        }
+      }
+    ],
+    "solid": [
+      {
+        "round": 1,
+        "result": {
+          "framework": "solid",
+          "totalDurationMs": 2447.5,
+          "measuredTicks": 120,
+          "tickLatencyMs": {
+            "min": 15.8,
+            "max": 39.2,
+            "mean": 20.268,
+            "p50": 19.2,
+            "p95": 26.5,
+            "count": 120
+          },
+          "droppedFrames": 114,
+          "sparseComputeCalls": 880,
+          "denseComputeCalls": 11520,
+          "longTaskCount": 0,
+          "longTaskDurationMs": 0,
+          "checksum": "1e2e1f58",
+          "completedAt": "2026-04-05T12:43:12.908Z"
+        },
+        "browserMetrics": {
+          "LayoutDuration": 1.013143,
+          "RecalcStyleDuration": 0.131192,
+          "ScriptDuration": 0.049234,
+          "TaskDuration": 3.248116,
+          "JSHeapUsedSize": 5466872
+        }
+      },
+      {
+        "round": 2,
+        "result": {
+          "framework": "solid",
+          "totalDurationMs": 2276.7,
+          "measuredTicks": 120,
+          "tickLatencyMs": {
+            "min": 15.3,
+            "max": 27.9,
+            "mean": 18.921,
+            "p50": 18.4,
+            "p95": 24.2,
+            "count": 120
+          },
+          "droppedFrames": 106,
+          "sparseComputeCalls": 880,
+          "denseComputeCalls": 11520,
+          "longTaskCount": 0,
+          "longTaskDurationMs": 0,
+          "checksum": "1e2e1f58",
+          "completedAt": "2026-04-05T12:43:23.874Z"
+        },
+        "browserMetrics": {
+          "LayoutDuration": 0.945084,
+          "RecalcStyleDuration": 0.120435,
+          "ScriptDuration": 0.064584,
+          "TaskDuration": 3.087848,
+          "JSHeapUsedSize": 6135496
+        }
+      },
+      {
+        "round": 3,
+        "result": {
+          "framework": "solid",
+          "totalDurationMs": 2626.2,
+          "measuredTicks": 120,
+          "tickLatencyMs": {
+            "min": 15.6,
+            "max": 34.8,
+            "mean": 21.841,
+            "p50": 21.5,
+            "p95": 28.8,
+            "count": 120
+          },
+          "droppedFrames": 118,
+          "sparseComputeCalls": 880,
+          "denseComputeCalls": 11520,
+          "longTaskCount": 0,
+          "longTaskDurationMs": 0,
+          "checksum": "1e2e1f58",
+          "completedAt": "2026-04-05T12:43:35.991Z"
+        },
+        "browserMetrics": {
+          "LayoutDuration": 1.081557,
+          "RecalcStyleDuration": 0.13418,
+          "ScriptDuration": 0.0567,
+          "TaskDuration": 3.501483,
+          "JSHeapUsedSize": 5583812
+        }
+      },
+      {
+        "round": 4,
+        "result": {
+          "framework": "solid",
+          "totalDurationMs": 2413.7,
+          "measuredTicks": 120,
+          "tickLatencyMs": {
+            "min": 16.3,
+            "max": 30.2,
+            "mean": 20.015,
+            "p50": 19.6,
+            "p95": 25.5,
+            "count": 120
+          },
+          "droppedFrames": 116,
+          "sparseComputeCalls": 880,
+          "denseComputeCalls": 11520,
+          "longTaskCount": 0,
+          "longTaskDurationMs": 0,
+          "checksum": "1e2e1f58",
+          "completedAt": "2026-04-05T12:43:49.547Z"
+        },
+        "browserMetrics": {
+          "LayoutDuration": 1.001447,
+          "RecalcStyleDuration": 0.135969,
+          "ScriptDuration": 0.054389,
+          "TaskDuration": 3.276648,
+          "JSHeapUsedSize": 5657548
+        }
+      },
+      {
+        "round": 5,
+        "result": {
+          "framework": "solid",
+          "totalDurationMs": 2731,
+          "measuredTicks": 120,
+          "tickLatencyMs": {
+            "min": 17.6,
+            "max": 35.3,
+            "mean": 22.737,
+            "p50": 22.2,
+            "p95": 29.5,
+            "count": 120
+          },
+          "droppedFrames": 120,
+          "sparseComputeCalls": 880,
+          "denseComputeCalls": 11520,
+          "longTaskCount": 0,
+          "longTaskDurationMs": 0,
+          "checksum": "1e2e1f58",
+          "completedAt": "2026-04-05T12:44:01.013Z"
+        },
+        "browserMetrics": {
+          "LayoutDuration": 1.10744,
+          "RecalcStyleDuration": 0.146562,
+          "ScriptDuration": 0.059833,
+          "TaskDuration": 3.558031,
+          "JSHeapUsedSize": 5788904
+        }
+      }
+    ]
+  },
+  "aggregates": {
+    "react": {
+      "checksums": [
+        "1e2e1f58"
+      ],
+      "totalDurationMs": {
+        "min": 3053.1,
+        "max": 3299.8,
+        "mean": 3187.14,
+        "median": 3168.2
+      },
+      "tickMeanMs": {
+        "min": 25.294,
+        "max": 27.343,
+        "mean": 26.415,
+        "median": 26.26
+      },
+      "tickP95Ms": {
+        "min": 28.8,
+        "max": 37.5,
+        "mean": 33,
+        "median": 32.8
+      },
+      "droppedFrames": {
+        "min": 120,
+        "max": 121,
+        "mean": 120.8,
+        "median": 121
+      },
+      "sparseComputeCalls": {
+        "min": 57600,
+        "max": 57600,
+        "mean": 57600,
+        "median": 57600
+      },
+      "denseComputeCalls": {
+        "min": 11520,
+        "max": 11520,
+        "mean": 11520,
+        "median": 11520
+      },
+      "longTaskCount": {
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "median": 0
+      },
+      "longTaskDurationMs": {
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "median": 0
+      },
+      "taskDuration": {
+        "min": 4.097,
+        "max": 4.525,
+        "mean": 4.299,
+        "median": 4.322
+      },
+      "scriptDuration": {
+        "min": 1.357,
+        "max": 1.523,
+        "mean": 1.439,
+        "median": 1.438
+      },
+      "jsHeapUsedSizeMb": {
+        "min": 5.517,
+        "max": 10.496,
+        "mean": 7.919,
+        "median": 8.864
+      }
+    },
+    "react-compiler": {
+      "checksums": [
+        "1e2e1f58"
+      ],
+      "totalDurationMs": {
+        "min": 2515.5,
+        "max": 2902.8,
+        "mean": 2751.24,
+        "median": 2831.6
+      },
+      "tickMeanMs": {
+        "min": 20.827,
+        "max": 24.029,
+        "mean": 22.782,
+        "median": 23.444
+      },
+      "tickP95Ms": {
+        "min": 24.9,
+        "max": 29.8,
+        "mean": 27.6,
+        "median": 28.4
+      },
+      "droppedFrames": {
+        "min": 120,
+        "max": 120,
+        "mean": 120,
+        "median": 120
+      },
+      "sparseComputeCalls": {
+        "min": 760,
+        "max": 760,
+        "mean": 760,
+        "median": 760
+      },
+      "denseComputeCalls": {
+        "min": 11520,
+        "max": 11520,
+        "mean": 11520,
+        "median": 11520
+      },
+      "longTaskCount": {
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "median": 0
+      },
+      "longTaskDurationMs": {
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "median": 0
+      },
+      "taskDuration": {
+        "min": 3.413,
+        "max": 3.957,
+        "mean": 3.722,
+        "median": 3.823
+      },
+      "scriptDuration": {
+        "min": 0.662,
+        "max": 0.773,
+        "mean": 0.717,
+        "median": 0.719
+      },
+      "jsHeapUsedSizeMb": {
+        "min": 7.153,
+        "max": 7.611,
+        "mean": 7.261,
+        "median": 7.184
+      }
+    },
+    "solid": {
+      "checksums": [
+        "1e2e1f58"
+      ],
+      "totalDurationMs": {
+        "min": 2276.7,
+        "max": 2731,
+        "mean": 2499.02,
+        "median": 2447.5
+      },
+      "tickMeanMs": {
+        "min": 18.921,
+        "max": 22.737,
+        "mean": 20.756,
+        "median": 20.268
+      },
+      "tickP95Ms": {
+        "min": 24.2,
+        "max": 29.5,
+        "mean": 26.9,
+        "median": 26.5
+      },
+      "droppedFrames": {
+        "min": 106,
+        "max": 120,
+        "mean": 114.8,
+        "median": 116
+      },
+      "sparseComputeCalls": {
+        "min": 880,
+        "max": 880,
+        "mean": 880,
+        "median": 880
+      },
+      "denseComputeCalls": {
+        "min": 11520,
+        "max": 11520,
+        "mean": 11520,
+        "median": 11520
+      },
+      "longTaskCount": {
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "median": 0
+      },
+      "longTaskDurationMs": {
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "median": 0
+      },
+      "taskDuration": {
+        "min": 3.088,
+        "max": 3.558,
+        "mean": 3.334,
+        "median": 3.277
+      },
+      "scriptDuration": {
+        "min": 0.049,
+        "max": 0.065,
+        "mean": 0.057,
+        "median": 0.057
+      },
+      "jsHeapUsedSizeMb": {
+        "min": 5.214,
+        "max": 5.851,
+        "mean": 5.461,
+        "median": 5.395
+      }
+    }
+  }
+}
